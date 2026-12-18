@@ -2,7 +2,7 @@
 import json
 import requests
 
-USERNAME = "Abinavbalu"
+USERNAME = "AbinavBalasubbiramaniam"
 
 URL = "https://leetcode.com/graphql"
 
